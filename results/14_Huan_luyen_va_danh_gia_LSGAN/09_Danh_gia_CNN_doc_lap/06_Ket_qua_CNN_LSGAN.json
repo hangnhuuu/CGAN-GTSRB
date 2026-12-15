@@ -1,0 +1,19 @@
+{
+    "ten_mo_hinh": "Conditional LSGAN",
+    "epoch_generator": 50,
+    "epoch_cnn": 13,
+    "accuracy_cnn_anh_that": 0.9829131652661064,
+    "so_anh_danh_gia": 5000,
+    "so_anh_moi_lop": 1000,
+    "so_noise_doc_lap": 1000,
+    "so_anh_phu_hop": 4752,
+    "so_anh_khong_phu_hop": 248,
+    "ty_le_phu_hop_nhan": 0.9504,
+    "macro_precision": 0.9572389019479133,
+    "macro_recall": 0.9503999999999999,
+    "macro_f1": 0.9506494953316869,
+    "do_tin_cay_trung_binh": 0.9778113961219788,
+    "xac_suat_nhan_dieu_kien_trung_binh": 0.9449926018714905,
+    "thoi_gian_sinh_anh_giay": 1.7520004069997412,
+    "thoi_gian_du_doan_giay": 0.4166474010003185
+}

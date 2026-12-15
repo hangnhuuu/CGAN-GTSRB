@@ -1,0 +1,18 @@
+{
+    "epoch": 50,
+    "so_anh": 80,
+    "kich_thuoc_anh": [
+        64,
+        64
+    ],
+    "khoang_pixel": [
+        0,
+        255
+    ],
+    "nguong_pixel_toi": 30,
+    "nguong_pixel_sang": 225,
+    "dieu_kien_pixel_toi": "<=",
+    "dieu_kien_pixel_sang": ">=",
+    "phuong_phap_chuyen_xam": "cv2.COLOR_RGB2GRAY",
+    "phuong_phap_laplacian": "cv2.Laplacian CV_64F"
+}

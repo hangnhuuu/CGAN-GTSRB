@@ -1,0 +1,119 @@
+{
+    "ten_mo_hinh": "Conditional DCGAN Baseline",
+    "trang_thai": "Cau hinh khoi dau - chua huan luyen",
+    "du_lieu": {
+        "ten_bo_du_lieu": "GTSRB",
+        "so_lop": 5,
+        "cac_lop_goc": [
+            1,
+            2,
+            12,
+            13,
+            38
+        ],
+        "anh_xa_nhan": {
+            "1": 0,
+            "2": 1,
+            "12": 2,
+            "13": 3,
+            "38": 4
+        },
+        "anh_xa_nguoc": {
+            "0": 1,
+            "1": 2,
+            "2": 12,
+            "3": 13,
+            "4": 38
+        },
+        "ten_lop_moi": {
+            "0": "Giới hạn tốc độ 30 km/h",
+            "1": "Giới hạn tốc độ 50 km/h",
+            "2": "Đường ưu tiên",
+            "3": "Nhường đường",
+            "4": "Đi về phía bên phải"
+        },
+        "so_anh_huan_luyen": 7230,
+        "so_anh_kiem_thu": 3570,
+        "kich_thuoc_anh": 64,
+        "so_kenh_mau": 3,
+        "mean": [
+            0.5,
+            0.5,
+            0.5
+        ],
+        "std": [
+            0.5,
+            0.5,
+            0.5
+        ],
+        "mien_gia_tri_pixel": [
+            -1.0,
+            1.0
+        ],
+        "su_dung_tap_kiem_thu_de_huan_luyen": false
+    },
+    "kien_truc": {
+        "so_chieu_nhieu": 100,
+        "so_chieu_embedding_g": 50,
+        "so_kenh_co_so_g": 64,
+        "so_kenh_co_so_d": 64,
+        "he_so_leaky_relu": 0.2
+    },
+    "huan_luyen": {
+        "so_epoch_chay_thu": 2,
+        "so_epoch_toi_thieu": 50,
+        "so_epoch_chinh_thuc": 50,
+        "toc_do_hoc_g": 0.0002,
+        "toc_do_hoc_d": 0.0002,
+        "bo_toi_uu": "Adam",
+        "beta_1": 0.5,
+        "beta_2": 0.999,
+        "ham_mat_mat": "BCEWithLogitsLoss",
+        "so_lan_cap_nhat_d": 1,
+        "so_lan_cap_nhat_g": 1
+    },
+    "dataloader": {
+        "kich_thuoc_batch": 64,
+        "so_tien_trinh": 2,
+        "ghim_bo_nho": true,
+        "xao_tron_huan_luyen": true,
+        "xao_tron_kiem_thu": false,
+        "bo_batch_cuoi": false,
+        "so_batch_moi_epoch": 113,
+        "kich_thuoc_batch_cuoi": 62
+    },
+    "tai_lap_thuc_nghiem": {
+        "hat_giong": 42,
+        "cudnn_deterministic": true,
+        "cudnn_benchmark": false
+    },
+    "theo_doi": {
+        "chu_ky_luu_anh": 5,
+        "luu_anh_epoch_dau_tien": true,
+        "chu_ky_luu_checkpoint": 5,
+        "luu_checkpoint_epoch_cuoi": true,
+        "so_anh_theo_doi_moi_lop": 10,
+        "tong_so_anh_theo_doi": 50,
+        "su_dung_vector_nhieu_co_dinh": true,
+        "su_dung_nhan_co_dinh": true,
+        "so_anh_sinh_toi_thieu": 16
+    },
+    "kiem_tra_dataloader": {
+        "so_anh_da_doc": 7230,
+        "so_batch_da_doc": 113,
+        "pixel_nho_nhat": -1.0,
+        "pixel_lon_nhat": 1.0,
+        "thoi_gian_doc_va_kiem_tra_giay": 3.826,
+        "toc_do_doc_va_kiem_tra_anh_moi_giay": 1889.69
+    },
+    "moi_truong": {
+        "python": "3.13.18",
+        "numpy": "2.4.6",
+        "pandas": "2.2.3",
+        "pytorch": "2.14.1+cu130",
+        "torchvision": "0.29.1+cu130",
+        "cuda": "13.0",
+        "thiet_bi": "cuda",
+        "gpu": "Tesla T4"
+    }
+}

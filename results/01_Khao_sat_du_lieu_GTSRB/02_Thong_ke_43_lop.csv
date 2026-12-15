@@ -1,0 +1,44 @@
+﻿Nhãn gốc,Tên biển báo,Số ảnh huấn luyện,Số ảnh kiểm thử,Tổng số ảnh,Tỷ lệ huấn luyện (%)
+0,Giới hạn tốc độ 20 km/h,150,60,210,0.56
+1,Giới hạn tốc độ 30 km/h,1500,720,2220,5.63
+2,Giới hạn tốc độ 50 km/h,1500,750,2250,5.63
+3,Giới hạn tốc độ 60 km/h,960,450,1410,3.6
+4,Giới hạn tốc độ 70 km/h,1320,660,1980,4.95
+5,Giới hạn tốc độ 80 km/h,1260,630,1890,4.73
+6,Hết giới hạn tốc độ 80 km/h,300,150,450,1.13
+7,Giới hạn tốc độ 100 km/h,960,450,1410,3.6
+8,Giới hạn tốc độ 120 km/h,960,450,1410,3.6
+9,Cấm vượt,990,480,1470,3.72
+10,"Cấm xe trên 3,5 tấn vượt",1350,660,2010,5.07
+11,Giao nhau với đường không ưu tiên,900,420,1320,3.38
+12,Đường ưu tiên,1410,690,2100,5.29
+13,Nhường đường,1440,720,2160,5.41
+14,Dừng lại (STOP),540,270,810,2.03
+15,Cấm các loại xe,420,210,630,1.58
+16,"Cấm xe trên 3,5 tấn",300,150,450,1.13
+17,Cấm đi vào,750,360,1110,2.82
+18,Cảnh báo nguy hiểm chung,810,390,1200,3.04
+19,Đường cong nguy hiểm bên trái,150,60,210,0.56
+20,Đường cong nguy hiểm bên phải,240,90,330,0.9
+21,Đường cong kép,240,90,330,0.9
+22,Đường không bằng phẳng,270,120,390,1.01
+23,Đường trơn trượt,360,150,510,1.35
+24,Đường hẹp bên phải,180,90,270,0.68
+25,Công trường,1020,480,1500,3.83
+26,Đèn tín hiệu giao thông,420,180,600,1.58
+27,Người đi bộ,180,60,240,0.68
+28,Trẻ em qua đường,360,150,510,1.35
+29,Xe đạp qua đường,180,90,270,0.68
+30,Cảnh báo băng tuyết,300,150,450,1.13
+31,Động vật hoang dã qua đường,540,270,810,2.03
+32,Hết mọi giới hạn tốc độ và cấm vượt,180,60,240,0.68
+33,Bắt buộc rẽ phải phía trước,480,210,690,1.8
+34,Bắt buộc rẽ trái phía trước,300,120,420,1.13
+35,Bắt buộc đi thẳng,810,390,1200,3.04
+36,Bắt buộc đi thẳng hoặc rẽ phải,270,120,390,1.01
+37,Bắt buộc đi thẳng hoặc rẽ trái,150,60,210,0.56
+38,Đi về phía bên phải,1380,690,2070,5.18
+39,Đi về phía bên trái,210,90,300,0.79
+40,Bắt buộc đi theo vòng xuyến,240,90,330,0.9
+41,Hết cấm vượt,180,60,240,0.68
+42,"Hết cấm vượt đối với xe trên 3,5 tấn",180,90,270,0.68

@@ -1,0 +1,21 @@
+{
+    "mo_hinh": "Conditional DCGAN Baseline",
+    "epoch": 50,
+    "thiet_bi": "cpu",
+    "so_lop": 5,
+    "so_anh_moi_lop": 16,
+    "tong_so_anh": 80,
+    "so_anh_png_hop_le": 80,
+    "random_seed": 42,
+    "so_chieu_nhieu": 100,
+    "phan_phoi_nhieu": "N(0, 1)",
+    "noise_giong_nhau_giua_cac_lop": true,
+    "kich_thuoc_anh": [
+        64,
+        64
+    ],
+    "khong_gian_mau": "RGB",
+    "dinh_dang_anh": "PNG",
+    "tong_thoi_gian_sinh_giay": 1.4423525400006838,
+    "toc_do_sinh_anh_giay": 55.4649420175473
+}

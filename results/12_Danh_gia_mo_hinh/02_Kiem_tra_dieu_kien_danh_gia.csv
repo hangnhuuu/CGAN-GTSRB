@@ -1,0 +1,16 @@
+﻿Tiêu chí,Đạt yêu cầu
+Mô hình đã huấn luyện đủ 50 epoch,True
+Lịch sử có đủ 50 epoch,True
+Thứ tự epoch chính xác,True
+Các chỉ số huấn luyện hữu hạn,True
+Đủ 11 checkpoint,True
+Đủ 80 ảnh PNG đã kiểm chứng,True
+Kích thước tensor ảnh chính xác,True
+Kích thước tensor Noise chính xác,True
+Kích thước tensor nhãn chính xác,True
+Nhãn điều kiện chính xác,True
+Noise giống nhau giữa các lớp,True
+Ảnh sinh hữu hạn,True
+Miền giá trị ảnh hợp lệ,True
+Generator ở chế độ đánh giá,True
+Discriminator ở chế độ đánh giá,True

@@ -1,0 +1,80 @@
+{
+    "ten_bo_du_lieu": "GTSRB",
+    "phien_ban_torchvision": "0.29.1+cu130",
+    "so_lop": 5,
+    "cac_lop_goc": [
+        1,
+        2,
+        12,
+        13,
+        38
+    ],
+    "anh_xa_thuan": {
+        "1": 0,
+        "2": 1,
+        "12": 2,
+        "13": 3,
+        "38": 4
+    },
+    "anh_xa_nguoc": {
+        "0": 1,
+        "1": 2,
+        "2": 12,
+        "3": 13,
+        "4": 38
+    },
+    "ten_lop_moi": {
+        "0": "Giới hạn tốc độ 30 km/h",
+        "1": "Giới hạn tốc độ 50 km/h",
+        "2": "Đường ưu tiên",
+        "3": "Nhường đường",
+        "4": "Đi về phía bên phải"
+    },
+    "kich_thuoc_anh": [
+        64,
+        64
+    ],
+    "khong_gian_mau": "RGB",
+    "so_kenh_mau": 3,
+    "kich_thuoc_tensor": [
+        3,
+        64,
+        64
+    ],
+    "phuong_phap_noi_suy": "bilinear",
+    "antialias": true,
+    "chuan_hoa": {
+        "mean": [
+            0.5,
+            0.5,
+            0.5
+        ],
+        "std": [
+            0.5,
+            0.5,
+            0.5
+        ],
+        "mien_gia_tri": [
+            -1.0,
+            1.0
+        ]
+    },
+    "kieu_du_lieu_anh": "torch.float32",
+    "kieu_du_lieu_nhan": "torch.int64",
+    "so_luong_du_lieu": {
+        "huan_luyen": 7230,
+        "kiem_thu": 3570,
+        "tong_cong": 10800
+    },
+    "so_phan_tu_loi": 0,
+    "tang_cuong_du_lieu": false,
+    "can_bang_lai_du_lieu": false,
+    "loc_anh_theo_do_sang_va_do_mo": false,
+    "su_dung_tap_kiem_thu_de_huan_luyen": false,
+    "quy_trinh": [
+        "Convert RGB",
+        "Resize 64x64",
+        "ToTensor",
+        "Normalize"
+    ]
+}

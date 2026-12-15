@@ -1,0 +1,144 @@
+{
+    "cnn_doc_lap": {
+        "so_anh_huan_luyen": 5790,
+        "so_anh_xac_thuc": 1440,
+        "so_anh_kiem_thu": 3570,
+        "so_tham_so": 913957,
+        "so_epoch_huan_luyen": 20,
+        "epoch_tot_nhat": 13,
+        "validation_accuracy": 0.9951388888888889,
+        "test_accuracy": 0.9829131652661064,
+        "test_loss": 0.086309,
+        "macro_precision": 0.983757,
+        "macro_recall": 0.982553,
+        "macro_f1": 0.982854
+    },
+    "generator_baseline": {
+        "ten_mo_hinh": "Conditional DCGAN Baseline",
+        "epoch": 50,
+        "ham_mat_mat": "BCEWithLogitsLoss",
+        "so_anh_danh_gia": 5000,
+        "so_anh_moi_lop": 1000,
+        "hat_giong_danh_gia": 2026,
+        "so_anh_phu_hop": 4771,
+        "so_anh_khong_phu_hop": 229,
+        "label_agreement": 0.9542,
+        "macro_precision": 0.9604884465502851,
+        "macro_f1": 0.9540397046340203,
+        "xac_suat_du_doan_trung_binh": 0.9811939597129822,
+        "xac_suat_nhan_dieu_kien_trung_binh": 0.9486373066902161
+    },
+    "ket_qua_tung_lop": [
+        {
+            "Nhãn": 0,
+            "Tên biển báo": "30 km/h",
+            "Số ảnh sinh": 1000,
+            "Số ảnh phù hợp": 996,
+            "Số ảnh không phù hợp": 4,
+            "Label Agreement (%)": 99.6,
+            "Precision": 0.8320802005012531,
+            "Recall": 0.996,
+            "F1-score": 0.9066909421939008,
+            "Xác suất dự đoán trung bình": 0.9906558990478516,
+            "Xác suất nhãn điều kiện trung bình": 0.9884741306304932
+        },
+        {
+            "Nhãn": 1,
+            "Tên biển báo": "50 km/h",
+            "Số ảnh sinh": 1000,
+            "Số ảnh phù hợp": 811,
+            "Số ảnh không phù hợp": 189,
+            "Label Agreement (%)": 81.10000000000001,
+            "Precision": 0.991442542787286,
+            "Recall": 0.811,
+            "F1-score": 0.8921892189218922,
+            "Xác suất dự đoán trung bình": 0.9538701176643372,
+            "Xác suất nhãn điều kiện trung bình": 0.8106010556221008
+        },
+        {
+            "Nhãn": 2,
+            "Tên biển báo": "Đường ưu tiên",
+            "Số ảnh sinh": 1000,
+            "Số ảnh phù hợp": 997,
+            "Số ảnh không phù hợp": 3,
+            "Label Agreement (%)": 99.7,
+            "Precision": 0.9920398009950249,
+            "Recall": 0.997,
+            "F1-score": 0.9945137157107232,
+            "Xác suất dự đoán trung bình": 0.9925749897956848,
+            "Xác suất nhãn điều kiện trung bình": 0.9907081127166748
+        },
+        {
+            "Nhãn": 3,
+            "Tên biển báo": "Nhường đường",
+            "Số ảnh sinh": 1000,
+            "Số ảnh phù hợp": 996,
+            "Số ảnh không phù hợp": 4,
+            "Label Agreement (%)": 99.6,
+            "Precision": 0.9930209371884346,
+            "Recall": 0.996,
+            "F1-score": 0.9945082376435347,
+            "Xác suất dự đoán trung bình": 0.9939783811569214,
+            "Xác suất nhãn điều kiện trung bình": 0.991068959236145
+        },
+        {
+            "Nhãn": 4,
+            "Tên biển báo": "Đi về bên phải",
+            "Số ảnh sinh": 1000,
+            "Số ảnh phù hợp": 971,
+            "Số ảnh không phù hợp": 29,
+            "Label Agreement (%)": 97.1,
+            "Precision": 0.9938587512794268,
+            "Recall": 0.971,
+            "F1-score": 0.9822964087000505,
+            "Xác suất dự đoán trung bình": 0.9748901128768921,
+            "Xác suất nhãn điều kiện trung bình": 0.9623343348503113
+        }
+    ],
+    "ma_tran_nham_lan": [
+        [
+            996,
+            0,
+            1,
+            2,
+            1
+        ],
+        [
+            185,
+            811,
+            2,
+            1,
+            1
+        ],
+        [
+            0,
+            0,
+            997,
+            0,
+            3
+        ],
+        [
+            1,
+            0,
+            2,
+            996,
+            1
+        ],
+        [
+            15,
+            7,
+            3,
+            4,
+            971
+        ]
+    ],
+    "cap_nham_lan_lon_nhat": {
+        "Nhãn điều kiện": 1,
+        "Nhãn dự đoán": 0,
+        "Lớp yêu cầu": "50 km/h",
+        "Lớp dự đoán": "30 km/h",
+        "Số ảnh": 185,
+        "Tỷ lệ trên lớp yêu cầu (%)": 18.5,
+        "Tỷ lệ trên tổng ảnh không phù hợp (%)": 80.78602620087337
+    }
+}

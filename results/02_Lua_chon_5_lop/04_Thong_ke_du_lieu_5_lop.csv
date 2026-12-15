@@ -1,0 +1,6 @@
+﻿Nhãn gốc GTSRB,Nhãn mới cGAN,Tên biển báo,Số ảnh huấn luyện,Số ảnh kiểm thử,Tổng số ảnh,Tỷ lệ huấn luyện (%)
+1,0,Giới hạn tốc độ 30 km/h,1500,720,2220,20.75
+2,1,Giới hạn tốc độ 50 km/h,1500,750,2250,20.75
+12,2,Đường ưu tiên,1410,690,2100,19.5
+13,3,Nhường đường,1440,720,2160,19.92
+38,4,Đi về phía bên phải,1380,690,2070,19.09

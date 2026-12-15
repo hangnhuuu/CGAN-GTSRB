@@ -1,0 +1,8 @@
+﻿Ma,Noi_dung,Ket_qua
+PH01,Khả năng sinh ảnh có điều kiện,Sinh được ảnh RGB 64x64 thuộc 5 lớp theo nhãn chỉ định.
+PH02,Độ đa dạng nội lớp,16 ảnh khác nhau về tensor trong mỗi lớp; MAE trung bình 0.311376.
+PH03,Ảnh hưởng của nhãn,"Khi cố định Noise và thay đổi nhãn, MAE trung bình đạt 0.169466."
+PH04,Ảnh hưởng của Noise,Tương quan độ sáng trung bình giữa các lớp đạt 0.970865 trên 16 Noise.
+PH05,Mức độ phù hợp nhãn,"4752/5000 ảnh phù hợp nhãn theo CNN, tương ứng 95.04%."
+PH06,Lớp có mức phù hợp nhãn cao nhất,Giới hạn tốc độ 30 km/h: 99.90%.
+PH07,Lớp có mức phù hợp nhãn thấp nhất,Giới hạn tốc độ 50 km/h: 82.80%.

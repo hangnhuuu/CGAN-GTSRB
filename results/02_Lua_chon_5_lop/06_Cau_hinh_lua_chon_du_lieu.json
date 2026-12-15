@@ -1,0 +1,138 @@
+{
+    "ten_bo_du_lieu": "GTSRB",
+    "nguon_du_lieu": "Torchvision",
+    "phien_ban_torchvision": "0.29.1+cu130",
+    "so_lop_goc": 43,
+    "so_lop_da_chon": 5,
+    "cac_lop_da_chon": [
+        1,
+        2,
+        12,
+        13,
+        38
+    ],
+    "anh_xa_nhan": {
+        "1": 0,
+        "2": 1,
+        "12": 2,
+        "13": 3,
+        "38": 4
+    },
+    "anh_xa_nguoc": {
+        "0": 1,
+        "1": 2,
+        "2": 12,
+        "3": 13,
+        "4": 38
+    },
+    "ten_lop_moi": {
+        "0": "Giới hạn tốc độ 30 km/h",
+        "1": "Giới hạn tốc độ 50 km/h",
+        "2": "Đường ưu tiên",
+        "3": "Nhường đường",
+        "4": "Đi về phía bên phải"
+    },
+    "so_anh_huan_luyen_goc": 26640,
+    "so_anh_kiem_thu_goc": 12630,
+    "so_anh_huan_luyen_da_chon": 7230,
+    "so_anh_kiem_thu_da_chon": 3570,
+    "so_anh_huan_luyen_tung_lop": {
+        "0": 1500,
+        "1": 1500,
+        "2": 1410,
+        "3": 1440,
+        "4": 1380
+    },
+    "so_anh_kiem_thu_tung_lop": {
+        "0": 720,
+        "4": 690,
+        "2": 690,
+        "3": 720,
+        "1": 750
+    },
+    "ty_le_mat_can_bang_truoc": 10.0,
+    "ty_le_mat_can_bang_sau": 1.0869565217391304,
+    "chinh_sach_du_lieu": {
+        "cat_giam_de_can_bang": false,
+        "lay_mau_lap_lai_de_can_bang": false,
+        "tu_dong_loai_anh_toi": false,
+        "tu_dong_loai_anh_mo": false,
+        "chi_loai_anh_loi_hoac_sai_nhan_da_xac_minh": true,
+        "su_dung_tap_kiem_thu_de_huan_luyen": false
+    },
+    "tien_xu_ly_du_kien": {
+        "kich_thuoc_anh": [
+            64,
+            64
+        ],
+        "che_do_mau": "RGB",
+        "so_kenh_mau": 3,
+        "khoang_chuan_hoa": [
+            -1,
+            1
+        ]
+    },
+    "seed_anh_mau": 42,
+    "chi_so_anh_mau_5_lop": {
+        "0": [
+            278,
+            1304,
+            283,
+            1127,
+            805,
+            797,
+            1194,
+            291,
+            452,
+            1434
+        ],
+        "1": [
+            2819,
+            2252,
+            2203,
+            2613,
+            2883,
+            1922,
+            2321,
+            2396,
+            2468,
+            3035
+        ],
+        "2": [
+            13134,
+            13214,
+            12537,
+            12777,
+            12648,
+            12381,
+            13035,
+            13409,
+            13516,
+            12245
+        ],
+        "3": [
+            14950,
+            14150,
+            14628,
+            14028,
+            14538,
+            14624,
+            14086,
+            14863,
+            13780,
+            14882
+        ],
+        "4": [
+            25416,
+            25597,
+            24761,
+            25370,
+            25742,
+            25318,
+            25051,
+            24671,
+            25225,
+            24902
+        ]
+    }
+}

@@ -1,0 +1,8 @@
+﻿Sản phẩm,Tên tệp,Tồn tại,Dung lượng (KB)
+CNN độc lập,CNN_Doc_Lap_Best.pt,True,3584.25
+Checkpoint Baseline,Checkpoint_Epoch_050.pt,True,79290.69
+Bộ Noise đánh giá chung,Noise_va_nhan_danh_gia.pt,True,2424.74
+Kết quả tổng hợp JSON,01_Ket_qua_CNN_va_Baseline.json,True,4.48
+Kết quả tổng hợp CSV,02_Tong_hop_CNN_va_Baseline.csv,True,1.06
+Phát hiện và hạn chế CSV,03_Phat_hien_va_han_che.csv,True,1.48
+Phát hiện và hạn chế JSON,04_Phat_hien_va_han_che.json,True,2.39

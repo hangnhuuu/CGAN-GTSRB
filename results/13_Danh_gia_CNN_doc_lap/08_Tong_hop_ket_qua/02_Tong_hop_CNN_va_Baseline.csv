@@ -1,0 +1,26 @@
+﻿Nhóm đánh giá,Chỉ số,Giá trị
+cnn_doc_lap,so_anh_huan_luyen,5790
+cnn_doc_lap,so_anh_xac_thuc,1440
+cnn_doc_lap,so_anh_kiem_thu,3570
+cnn_doc_lap,so_tham_so,913957
+cnn_doc_lap,so_epoch_huan_luyen,20
+cnn_doc_lap,epoch_tot_nhat,13
+cnn_doc_lap,validation_accuracy,0.9951388888888889
+cnn_doc_lap,test_accuracy,0.9829131652661064
+cnn_doc_lap,test_loss,0.086309
+cnn_doc_lap,macro_precision,0.983757
+cnn_doc_lap,macro_recall,0.982553
+cnn_doc_lap,macro_f1,0.982854
+generator_baseline,ten_mo_hinh,Conditional DCGAN Baseline
+generator_baseline,epoch,50
+generator_baseline,ham_mat_mat,BCEWithLogitsLoss
+generator_baseline,so_anh_danh_gia,5000
+generator_baseline,so_anh_moi_lop,1000
+generator_baseline,hat_giong_danh_gia,2026
+generator_baseline,so_anh_phu_hop,4771
+generator_baseline,so_anh_khong_phu_hop,229
+generator_baseline,label_agreement,0.9542
+generator_baseline,macro_precision,0.9604884465502851
+generator_baseline,macro_f1,0.9540397046340203
+generator_baseline,xac_suat_du_doan_trung_binh,0.9811939597129822
+generator_baseline,xac_suat_nhan_dieu_kien_trung_binh,0.9486373066902161

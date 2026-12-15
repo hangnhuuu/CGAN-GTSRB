@@ -1,0 +1,59 @@
+{
+    "mo_hinh": "Conditional DCGAN Baseline",
+    "bo_du_lieu": "GTSRB",
+    "epoch": 50,
+    "thiet_bi": "cpu",
+    "so_lop": 5,
+    "anh_xa_nhan": {
+        "1": 0,
+        "2": 1,
+        "12": 2,
+        "13": 3,
+        "38": 4
+    },
+    "ten_lop_moi": {
+        "0": "Giới hạn tốc độ 30 km/h",
+        "1": "Giới hạn tốc độ 50 km/h",
+        "2": "Đường ưu tiên",
+        "3": "Nhường đường",
+        "4": "Đi về phía bên phải"
+    },
+    "kich_thuoc_anh": [
+        64,
+        64
+    ],
+    "so_kenh_mau": 3,
+    "so_chieu_nhieu": 100,
+    "so_anh_moi_lop": 16,
+    "tong_so_anh_danh_gia": 80,
+    "random_seed": 42,
+    "cac_epoch_checkpoint": [
+        0,
+        5,
+        10,
+        15,
+        20,
+        25,
+        30,
+        35,
+        40,
+        45,
+        50
+    ],
+    "cac_epoch_theo_doi": [
+        0,
+        1,
+        5,
+        10,
+        15,
+        20,
+        25,
+        30,
+        35,
+        40,
+        45,
+        50
+    ],
+    "noise_giong_nhau_giua_cac_lop": true,
+    "cap_nhat_trong_so": false
+}

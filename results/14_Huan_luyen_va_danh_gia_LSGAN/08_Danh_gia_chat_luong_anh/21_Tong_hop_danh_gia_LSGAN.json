@@ -1,0 +1,19 @@
+{
+    "ten_mo_hinh": "Conditional LSGAN",
+    "epoch": 50,
+    "so_lop": 5,
+    "so_noise_danh_gia": 16,
+    "so_anh_danh_gia": 80,
+    "so_cap_anh_cung_lop": 600,
+    "mae_cung_lop_trung_binh": 0.31137596481169266,
+    "so_cap_anh_khac_nhan": 160,
+    "mae_khac_nhan_trung_binh": 0.16946557296905668,
+    "do_sang_trung_binh": 108.31261596679687,
+    "do_tuong_phan_trung_binh": 50.39645083831232,
+    "laplacian_trung_binh": 2122.5628573164345,
+    "tuong_quan_do_sang_trung_binh": 0.970864685907783,
+    "so_luot_chon_anh_han_che": 20,
+    "so_anh_han_che_khac_nhau": 12,
+    "nguong_pixel_toi": 30,
+    "nguong_pixel_sang": 225
+}

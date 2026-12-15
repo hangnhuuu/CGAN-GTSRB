@@ -1,0 +1,13 @@
+﻿Tiêu chí,Đạt yêu cầu
+Checkpoint tồn tại,True
+Checkpoint tại Epoch 50,True
+Epoch tiếp theo bằng 51,True
+Lịch sử đầy đủ 50 Epoch,True
+Lịch sử khớp kết quả huấn luyện,True
+Trọng số và buffer Generator,True
+Trọng số và buffer Discriminator,True
+Trạng thái Adam Generator,True
+Trạng thái Adam Discriminator,True
+Adam G đủ 5650 bước,True
+Adam D đủ 5650 bước,True
+Trạng thái RNG,True

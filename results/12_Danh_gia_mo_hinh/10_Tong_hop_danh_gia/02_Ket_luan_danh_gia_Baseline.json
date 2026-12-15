@@ -1,0 +1,98 @@
+{
+    "mo_hinh": "Conditional DCGAN Baseline",
+    "bo_du_lieu": "GTSRB",
+    "so_lop": 5,
+    "so_anh_huan_luyen": 7230,
+    "so_epoch": 50,
+    "kich_thuoc_anh": [
+        3,
+        64,
+        64
+    ],
+    "ket_qua_da_dat": [
+        "Hoàn thành huấn luyện 50 epoch.",
+        "Sinh ảnh theo 5 nhãn điều kiện.",
+        "Sinh 16 tensor ảnh khác nhau cho mỗi lớp trong mẫu khảo sát.",
+        "Quan sát được tiến triển ảnh sinh qua các checkpoint.",
+        "Ghi nhận ảnh hưởng của Noise và nhãn điều kiện.",
+        "Đánh giá định lượng một số đặc điểm chất lượng ảnh.",
+        "Xác định các hạn chế của mô hình Baseline."
+    ],
+    "noi_dung_chua_duoc_khang_dinh": [
+        "Mô hình đã hội tụ hoàn toàn.",
+        "Mô hình hoàn toàn không gặp Mode Collapse.",
+        "Tất cả ảnh sinh đều đúng nhãn về mặt ngữ nghĩa.",
+        "Epoch 50 là checkpoint có chất lượng tốt nhất.",
+        "Noise và nhãn điều kiện kiểm soát các đặc trưng độc lập.",
+        "Ảnh sinh giúp cải thiện mô hình phân loại biển báo.",
+        "Kết quả có thể khái quát cho toàn bộ không gian tiềm ẩn."
+    ],
+    "so_han_che": 7,
+    "ket_qua_danh_gia": [
+        {
+            "Nội dung": "Quá trình huấn luyện",
+            "Kết quả": "50 epoch",
+            "Kết luận": "Đáp ứng số epoch huấn luyện tối thiểu."
+        },
+        {
+            "Nội dung": "Số lớp biển báo",
+            "Kết quả": 5,
+            "Kết luận": "Mô hình hỗ trợ sinh ảnh theo 5 nhãn điều kiện."
+        },
+        {
+            "Nội dung": "Kích thước ảnh sinh",
+            "Kết quả": "3 × 64 × 64",
+            "Kết luận": "Đáp ứng cấu hình ảnh RGB 64 × 64."
+        },
+        {
+            "Nội dung": "Tiến triển ảnh sinh",
+            "Kết quả": "11 checkpoint, 550 lượt ảnh",
+            "Kết luận": "Đặc điểm biển báo dần xuất hiện qua quá trình huấn luyện, nhưng chất lượng không tăng đều."
+        },
+        {
+            "Nội dung": "Giữ nhãn, thay đổi Noise",
+            "Kết quả": "80 ảnh, 600 cặp ảnh",
+            "Kết luận": "Các Noise khác nhau tạo ra ảnh khác nhau trong phạm vi mẫu khảo sát."
+        },
+        {
+            "Nội dung": "MAE nội lớp trung bình",
+            "Kết quả": 0.251888,
+            "Kết luận": "Ảnh cùng lớp có sự khác biệt ở cấp độ pixel."
+        },
+        {
+            "Nội dung": "Giữ Noise, thay đổi nhãn",
+            "Kết quả": "16 Noise, 160 cặp ảnh",
+            "Kết luận": "Thay đổi nhãn điều kiện làm thay đổi đặc điểm ảnh sinh trong nhiều trường hợp."
+        },
+        {
+            "Nội dung": "MAE liên lớp trung bình",
+            "Kết quả": 0.161599,
+            "Kết luận": "Ảnh sinh có sự khác biệt khi thay đổi nhãn và giữ nguyên Noise."
+        },
+        {
+            "Nội dung": "Đánh giá chất lượng ảnh",
+            "Kết quả": "80 ảnh, 5 chỉ số",
+            "Kết luận": "Chất lượng ảnh sinh chưa đồng đều giữa các mẫu và lớp."
+        },
+        {
+            "Nội dung": "Tương quan độ sáng giữa các lớp",
+            "Kết quả": 0.930175,
+            "Kết luận": "Độ sáng giữa các lớp có tương quan thuận mạnh khi sử dụng cùng tập Noise khảo sát."
+        },
+        {
+            "Nội dung": "Noise có độ sáng thấp nhất",
+            "Kết quả": "Noise 12: 8.331250/255",
+            "Kết luận": "Một số Noise tạo ảnh quá tối trên cả 5 lớp."
+        },
+        {
+            "Nội dung": "Noise có độ sáng cao nhất",
+            "Kết quả": "Noise 16: 152.646680/255",
+            "Kết luận": "Độ sáng ảnh sinh biến thiên đáng kể theo Noise."
+        },
+        {
+            "Nội dung": "Hạn chế của Baseline",
+            "Kết quả": 7,
+            "Kết luận": "Cần cải thiện chất lượng và mở rộng đánh giá."
+        }
+    ]
+}

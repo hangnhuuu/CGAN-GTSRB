@@ -1,0 +1,12 @@
+﻿Epoch,Tên checkpoint,Số ảnh,Kích thước hợp lệ,Ảnh hữu hạn,Miền giá trị hợp lệ
+0,Checkpoint_Epoch_000.pt,50,True,True,True
+5,Checkpoint_Epoch_005.pt,50,True,True,True
+10,Checkpoint_Epoch_010.pt,50,True,True,True
+15,Checkpoint_Epoch_015.pt,50,True,True,True
+20,Checkpoint_Epoch_020.pt,50,True,True,True
+25,Checkpoint_Epoch_025.pt,50,True,True,True
+30,Checkpoint_Epoch_030.pt,50,True,True,True
+35,Checkpoint_Epoch_035.pt,50,True,True,True
+40,Checkpoint_Epoch_040.pt,50,True,True,True
+45,Checkpoint_Epoch_045.pt,50,True,True,True
+50,Checkpoint_Epoch_050.pt,50,True,True,True

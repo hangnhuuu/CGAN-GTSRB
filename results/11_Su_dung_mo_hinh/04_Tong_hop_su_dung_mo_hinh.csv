@@ -1,0 +1,15 @@
+﻿Thông số,Giá trị
+Mô hình,Conditional DCGAN Baseline
+Epoch,50
+Thiết bị,cpu
+Số lớp,5
+Số ảnh mỗi lớp,16
+Tổng số ảnh sinh,80
+Số ảnh PNG hợp lệ,80
+Số chiều Noise,100
+Random Seed,42
+Noise giống nhau giữa các lớp,True
+Kích thước ảnh,64 × 64
+Không gian màu,RGB
+Tổng thời gian sinh (giây),1.4423525400006838
+Tốc độ tổng hợp (ảnh/giây),55.4649420175473

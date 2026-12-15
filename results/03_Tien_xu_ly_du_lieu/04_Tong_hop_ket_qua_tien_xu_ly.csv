@@ -1,0 +1,13 @@
+﻿Chỉ tiêu,Kết quả
+Số lớp biển báo,5
+Số ảnh huấn luyện,7230
+Số ảnh kiểm thử,3570
+Tổng số ảnh,10800
+Số phần tử lỗi,0
+Chiều rộng ảnh,64
+Chiều cao ảnh,64
+Số kênh màu,3
+Pixel nhỏ nhất,-1.0
+Pixel lớn nhất,1.0
+Kiểu dữ liệu ảnh,torch.float32
+Kiểu dữ liệu nhãn,torch.int64

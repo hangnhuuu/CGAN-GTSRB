@@ -1,0 +1,51 @@
+[
+    {
+        "Mã": "PH01",
+        "Phát hiện": "CNN có khả năng nhận diện tốt ảnh thật",
+        "Bằng chứng": "Test Accuracy đạt 98,2913% trên 3570 ảnh",
+        "Hạn chế": "CNN vẫn phân loại sai 61 ảnh thật",
+        "Hướng xử lý": "Sử dụng CNN như công cụ đánh giá gián tiếp"
+    },
+    {
+        "Mã": "PH02",
+        "Phát hiện": "Baseline học được điều kiện nhãn",
+        "Bằng chứng": "4771/5000 ảnh phù hợp nhãn, đạt 95,42%",
+        "Hạn chế": "Vẫn tồn tại 229 ảnh không phù hợp",
+        "Hướng xử lý": "So sánh với Conditional LSGAN"
+    },
+    {
+        "Mã": "PH03",
+        "Phát hiện": "Lớp 50 km/h có mức phù hợp thấp nhất",
+        "Bằng chứng": "Label Agreement đạt 81,10%",
+        "Hạn chế": "185 ảnh được nhận diện thành 30 km/h",
+        "Hướng xử lý": "Ưu tiên đánh giá khả năng sinh chữ số"
+    },
+    {
+        "Mã": "PH04",
+        "Phát hiện": "Nhầm lẫn giữa 30 và 50 km/h bất đối xứng",
+        "Bằng chứng": "185 trường hợp 50 → 30 và 0 trường hợp 30 → 50",
+        "Hạn chế": "Chưa xác định đầy đủ nguyên nhân",
+        "Hướng xử lý": "So sánh ma trận nhầm lẫn giữa hai mô hình"
+    },
+    {
+        "Mã": "PH05",
+        "Phát hiện": "Một số ảnh sinh thiếu chi tiết",
+        "Bằng chứng": "Quan sát 31 ảnh không phù hợp nhãn",
+        "Hạn chế": "Ảnh tối, quá sáng hoặc ký hiệu biến dạng",
+        "Hướng xử lý": "Kết hợp đánh giá định lượng và trực quan"
+    },
+    {
+        "Mã": "PH06",
+        "Phát hiện": "CNN có thể dự đoán không phù hợp với độ tự tin cao",
+        "Bằng chứng": "Xác suất trung bình của 229 ảnh không phù hợp là 83,04%",
+        "Hạn chế": "Softmax không đảm bảo độ chính xác",
+        "Hướng xử lý": "Không sử dụng xác suất làm tiêu chí duy nhất"
+    },
+    {
+        "Mã": "PH07",
+        "Phát hiện": "Đánh giá được thực hiện trên 5000 ảnh sinh",
+        "Bằng chứng": "1000 vector Noise dùng chung cho 5 lớp",
+        "Hạn chế": "Chỉ sử dụng một bộ Noise đánh giá",
+        "Hướng xử lý": "Mở rộng nhiều hạt giống nếu có tài nguyên"
+    }
+]

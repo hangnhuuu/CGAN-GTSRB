@@ -1,0 +1,8 @@
+﻿Ma,Han_che,Bang_chung
+HC01,Chất lượng ảnh chưa đồng đều,"Một số ảnh bị mờ, nhiễu, quá tối hoặc quá sáng."
+HC02,Nhạy cảm với một số Noise,Noise 12 có tỷ lệ pixel tối trung bình 59.165039%.
+HC03,Chi tiết chữ số chưa hoàn chỉnh,Một số ảnh biển giới hạn tốc độ có chữ số khó đọc.
+HC04,Chi tiết mũi tên chưa đồng đều,Một số ảnh lớp đi về phía bên phải bị mất chi tiết mũi tên.
+HC05,Mức độ phù hợp nhãn chưa tuyệt đối,248/5000 ảnh không phù hợp nhãn theo dự đoán CNN.
+HC06,Giới hạn của chỉ số đánh giá,"MAE, Laplacian và CNN không phản ánh đầy đủ tính chân thực."
+HC07,Giới hạn phạm vi thực nghiệm,"Chỉ khảo sát 5 lớp, ảnh 64x64 và một lần huấn luyện với seed 42."

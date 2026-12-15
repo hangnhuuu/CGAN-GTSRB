@@ -1,0 +1,25 @@
+﻿Tiêu chí,Giá trị
+Số Epoch hoàn thành,50.0
+Số ảnh mỗi Epoch,7230.0
+Số batch mỗi Epoch,113.0
+Tổng số lượt ảnh huấn luyện,361500.0
+Tổng số lượt cập nhật Generator,5650.0
+Tổng số lượt cập nhật Discriminator,5650.0
+Loss G Epoch 1,1.3018467789369006
+Loss G Epoch 50,0.3207729001757515
+Loss G nhỏ nhất,0.1684274846092794
+Loss G lớn nhất,1.3018467789369006
+Loss G trung bình,0.3708720579962677
+Loss D Epoch 1,1.0147477160515792
+Loss D Epoch 50,0.19669502483034199
+Loss D nhỏ nhất,0.10168712576065486
+Loss D lớn nhất,1.0147477160515792
+Loss D trung bình,0.2342036530594773
+Điểm D ảnh thật Epoch 50,0.6642833912479762
+Điểm D ảnh giả Epoch 50,0.3399700267804609
+Điểm D ảnh giả trong bước G tại Epoch 50,0.2531980287896812
+Thời gian trung bình mỗi Epoch (giây),13.628640675279994
+Tổng thời gian tính toán huấn luyện (phút),11.357200562733329
+Thời gian phiên chạy hiện tại (phút),12.105848368966667
+Bộ nhớ GPU cấp phát cực đại phiên chạy (MiB),235.39794921875
+Bộ nhớ GPU dự trữ cực đại phiên chạy (MiB),340.0

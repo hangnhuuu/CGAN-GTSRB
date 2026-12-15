@@ -1,0 +1,30 @@
+﻿Nhóm,Siêu tham số,Giá trị
+Dữ liệu,Số lớp,5
+Dữ liệu,Kích thước ảnh,64 x 64
+Dữ liệu,Số kênh màu,3
+Kiến trúc,Số chiều vector nhiễu,100
+Kiến trúc,Embedding Generator,50
+Kiến trúc,Số kênh cơ sở G,64
+Kiến trúc,Số kênh cơ sở D,64
+Kiến trúc,LeakyReLU,0.2
+Huấn luyện,Batch size,64
+Huấn luyện,Epoch chạy thử,2
+Huấn luyện,Epoch chính thức,50
+Huấn luyện,Learning rate G,0.0002
+Huấn luyện,Learning rate D,0.0002
+Huấn luyện,Optimizer,Adam
+Huấn luyện,Beta 1,0.5
+Huấn luyện,Beta 2,0.999
+Huấn luyện,Loss,BCEWithLogitsLoss
+Huấn luyện,Tỷ lệ cập nhật D:G,1:1
+Huấn luyện,Random Seed,42
+DataLoader,Num workers,2
+DataLoader,Pin memory,True
+DataLoader,Shuffle Train,True
+DataLoader,Shuffle Test,False
+DataLoader,Drop last,False
+Theo dõi,Chu kỳ lưu ảnh,5
+Theo dõi,Chu kỳ Checkpoint,5
+Theo dõi,Số ảnh mỗi lớp,10
+Theo dõi,Tổng số ảnh,50
+Sử dụng,Số ảnh sinh tối thiểu,16

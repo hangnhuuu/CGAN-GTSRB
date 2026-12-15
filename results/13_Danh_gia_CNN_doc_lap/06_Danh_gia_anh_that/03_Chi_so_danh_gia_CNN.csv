@@ -1,0 +1,12 @@
+﻿Chỉ số,Giá trị
+test_loss,0.08630903004538215
+accuracy,0.9829131652661064
+precision_macro,0.9837566766613961
+recall_macro,0.9825526570048309
+f1_macro,0.9828542410400644
+precision_weighted,0.983467405694409
+recall_weighted,0.9829131652661064
+f1_weighted,0.9828945899582092
+so_anh_kiem_thu,3570.0
+so_anh_du_doan_dung,3509.0
+so_anh_du_doan_sai,61.0

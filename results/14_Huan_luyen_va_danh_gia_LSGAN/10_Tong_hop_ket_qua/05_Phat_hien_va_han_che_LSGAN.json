@@ -1,0 +1,76 @@
+{
+    "phat_hien": [
+        {
+            "Ma": "PH01",
+            "Noi_dung": "Khả năng sinh ảnh có điều kiện",
+            "Ket_qua": "Sinh được ảnh RGB 64x64 thuộc 5 lớp theo nhãn chỉ định."
+        },
+        {
+            "Ma": "PH02",
+            "Noi_dung": "Độ đa dạng nội lớp",
+            "Ket_qua": "16 ảnh khác nhau về tensor trong mỗi lớp; MAE trung bình 0.311376."
+        },
+        {
+            "Ma": "PH03",
+            "Noi_dung": "Ảnh hưởng của nhãn",
+            "Ket_qua": "Khi cố định Noise và thay đổi nhãn, MAE trung bình đạt 0.169466."
+        },
+        {
+            "Ma": "PH04",
+            "Noi_dung": "Ảnh hưởng của Noise",
+            "Ket_qua": "Tương quan độ sáng trung bình giữa các lớp đạt 0.970865 trên 16 Noise."
+        },
+        {
+            "Ma": "PH05",
+            "Noi_dung": "Mức độ phù hợp nhãn",
+            "Ket_qua": "4752/5000 ảnh phù hợp nhãn theo CNN, tương ứng 95.04%."
+        },
+        {
+            "Ma": "PH06",
+            "Noi_dung": "Lớp có mức phù hợp nhãn cao nhất",
+            "Ket_qua": "Giới hạn tốc độ 30 km/h: 99.90%."
+        },
+        {
+            "Ma": "PH07",
+            "Noi_dung": "Lớp có mức phù hợp nhãn thấp nhất",
+            "Ket_qua": "Giới hạn tốc độ 50 km/h: 82.80%."
+        }
+    ],
+    "han_che": [
+        {
+            "Ma": "HC01",
+            "Han_che": "Chất lượng ảnh chưa đồng đều",
+            "Bang_chung": "Một số ảnh bị mờ, nhiễu, quá tối hoặc quá sáng."
+        },
+        {
+            "Ma": "HC02",
+            "Han_che": "Nhạy cảm với một số Noise",
+            "Bang_chung": "Noise 12 có tỷ lệ pixel tối trung bình 59.165039%."
+        },
+        {
+            "Ma": "HC03",
+            "Han_che": "Chi tiết chữ số chưa hoàn chỉnh",
+            "Bang_chung": "Một số ảnh biển giới hạn tốc độ có chữ số khó đọc."
+        },
+        {
+            "Ma": "HC04",
+            "Han_che": "Chi tiết mũi tên chưa đồng đều",
+            "Bang_chung": "Một số ảnh lớp đi về phía bên phải bị mất chi tiết mũi tên."
+        },
+        {
+            "Ma": "HC05",
+            "Han_che": "Mức độ phù hợp nhãn chưa tuyệt đối",
+            "Bang_chung": "248/5000 ảnh không phù hợp nhãn theo dự đoán CNN."
+        },
+        {
+            "Ma": "HC06",
+            "Han_che": "Giới hạn của chỉ số đánh giá",
+            "Bang_chung": "MAE, Laplacian và CNN không phản ánh đầy đủ tính chân thực."
+        },
+        {
+            "Ma": "HC07",
+            "Han_che": "Giới hạn phạm vi thực nghiệm",
+            "Bang_chung": "Chỉ khảo sát 5 lớp, ảnh 64x64 và một lần huấn luyện với seed 42."
+        }
+    ]
+}

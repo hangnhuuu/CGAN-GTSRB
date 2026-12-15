@@ -1,0 +1,15 @@
+{
+    "ten_mo_hinh": "Conditional DCGAN Baseline",
+    "epoch_generator": 50,
+    "epoch_cnn": 13,
+    "tong_so_anh_sinh": 5000,
+    "so_anh_phu_hop": 4771,
+    "so_anh_khong_phu_hop": 229,
+    "label_agreement": 0.9542,
+    "precision_macro": 0.9604884465502851,
+    "recall_macro": 0.9541999999999999,
+    "f1_macro": 0.9540397046340203,
+    "xac_suat_du_doan_trung_binh": 0.9811939597129822,
+    "xac_suat_nhan_dieu_kien_trung_binh": 0.9486374258995056,
+    "thoi_gian_du_doan_giay": 0.5060235619998821
+}

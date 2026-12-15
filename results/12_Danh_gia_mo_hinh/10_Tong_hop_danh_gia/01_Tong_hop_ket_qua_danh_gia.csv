@@ -1,0 +1,14 @@
+﻿Nội dung,Kết quả,Kết luận
+Quá trình huấn luyện,50 epoch,Đáp ứng số epoch huấn luyện tối thiểu.
+Số lớp biển báo,5,Mô hình hỗ trợ sinh ảnh theo 5 nhãn điều kiện.
+Kích thước ảnh sinh,3 × 64 × 64,Đáp ứng cấu hình ảnh RGB 64 × 64.
+Tiến triển ảnh sinh,"11 checkpoint, 550 lượt ảnh","Đặc điểm biển báo dần xuất hiện qua quá trình huấn luyện, nhưng chất lượng không tăng đều."
+"Giữ nhãn, thay đổi Noise","80 ảnh, 600 cặp ảnh",Các Noise khác nhau tạo ra ảnh khác nhau trong phạm vi mẫu khảo sát.
+MAE nội lớp trung bình,0.251888,Ảnh cùng lớp có sự khác biệt ở cấp độ pixel.
+"Giữ Noise, thay đổi nhãn","16 Noise, 160 cặp ảnh",Thay đổi nhãn điều kiện làm thay đổi đặc điểm ảnh sinh trong nhiều trường hợp.
+MAE liên lớp trung bình,0.161599,Ảnh sinh có sự khác biệt khi thay đổi nhãn và giữ nguyên Noise.
+Đánh giá chất lượng ảnh,"80 ảnh, 5 chỉ số",Chất lượng ảnh sinh chưa đồng đều giữa các mẫu và lớp.
+Tương quan độ sáng giữa các lớp,0.930175,Độ sáng giữa các lớp có tương quan thuận mạnh khi sử dụng cùng tập Noise khảo sát.
+Noise có độ sáng thấp nhất,Noise 12: 8.331250/255,Một số Noise tạo ảnh quá tối trên cả 5 lớp.
+Noise có độ sáng cao nhất,Noise 16: 152.646680/255,Độ sáng ảnh sinh biến thiên đáng kể theo Noise.
+Hạn chế của Baseline,7,Cần cải thiện chất lượng và mở rộng đánh giá.

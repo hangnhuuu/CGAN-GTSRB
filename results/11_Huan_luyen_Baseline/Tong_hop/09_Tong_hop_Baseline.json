@@ -1,0 +1,47 @@
+{
+    "ten_mo_hinh": "Conditional DCGAN Baseline",
+    "trang_thai": "Hoan thanh huan luyen",
+    "so_epoch_hoan_thanh": 50,
+    "so_epoch_benchmark_tinh_vao_baseline": 0,
+    "so_anh_huan_luyen": 7230,
+    "so_lop": 5,
+    "tong_luot_xu_ly_anh": 361500,
+    "tong_so_batch": 5650,
+    "so_lan_cap_nhat_generator": 5650,
+    "so_lan_cap_nhat_discriminator": 5650,
+    "loss_epoch_1": {
+        "generator": 6.189796167719249,
+        "discriminator": 0.31113803759732517
+    },
+    "loss_epoch_50": {
+        "generator": 4.107454761990538,
+        "discriminator": 0.16677892276525166
+    },
+    "hieu_nang": {
+        "gpu": "Tesla T4",
+        "tong_thoi_gian_giay": 1074.1611397409997,
+        "thoi_gian_huan_luyen_thuan_tuy_giay": 755.0299738760041,
+        "thoi_gian_trung_binh_epoch_giay": 15.100599477520081,
+        "toc_do_anh_giay": 478.78893886054897,
+        "vram_cap_phat_cao_nhat_mib": 221.64892578125,
+        "vram_du_tru_cao_nhat_mib": 284.0
+    },
+    "tep_da_luu": {
+        "checkpoint_cuoi": "/content/drive/MyDrive/0. Classroom/3. NĂM 3/HK1(3)/Học sâu/CGAN_GTSRB/03_Diem_luu_huan_luyen/02_Baseline/Checkpoint_Epoch_050.pt",
+        "generator": "/content/drive/MyDrive/0. Classroom/3. NĂM 3/HK1(3)/Học sâu/CGAN_GTSRB/04_Mo_hinh/01_Baseline/Generator_Baseline_Epoch_050.pt",
+        "discriminator": "/content/drive/MyDrive/0. Classroom/3. NĂM 3/HK1(3)/Học sâu/CGAN_GTSRB/04_Mo_hinh/01_Baseline/Discriminator_Baseline_Epoch_050.pt",
+        "cau_hinh_mo_hinh": "/content/drive/MyDrive/0. Classroom/3. NĂM 3/HK1(3)/Học sâu/CGAN_GTSRB/04_Mo_hinh/01_Baseline/Cau_hinh_mo_hinh_Baseline.json",
+        "so_checkpoint": 11,
+        "so_luoi_anh_theo_doi": 12,
+        "so_bieu_do": 4
+    },
+    "kiem_chung": {
+        "lich_su_huan_luyen": true,
+        "checkpoint_cuoi": true,
+        "mo_hinh_da_luu": true,
+        "sai_lech_pixel_lon_nhat": 0.0,
+        "sai_lech_logit_lon_nhat": 0.0
+    },
+    "danh_gia_chat_luong_anh_chinh_thuc": false,
+    "giai_doan_tiep_theo": "14. Su dung mo hinh"
+}

@@ -1,0 +1,8 @@
+﻿Mã,Phát hiện,Bằng chứng,Hạn chế,Hướng xử lý
+PH01,CNN có khả năng nhận diện tốt ảnh thật,"Test Accuracy đạt 98,2913% trên 3570 ảnh",CNN vẫn phân loại sai 61 ảnh thật,Sử dụng CNN như công cụ đánh giá gián tiếp
+PH02,Baseline học được điều kiện nhãn,"4771/5000 ảnh phù hợp nhãn, đạt 95,42%",Vẫn tồn tại 229 ảnh không phù hợp,So sánh với Conditional LSGAN
+PH03,Lớp 50 km/h có mức phù hợp thấp nhất,"Label Agreement đạt 81,10%",185 ảnh được nhận diện thành 30 km/h,Ưu tiên đánh giá khả năng sinh chữ số
+PH04,Nhầm lẫn giữa 30 và 50 km/h bất đối xứng,185 trường hợp 50 → 30 và 0 trường hợp 30 → 50,Chưa xác định đầy đủ nguyên nhân,So sánh ma trận nhầm lẫn giữa hai mô hình
+PH05,Một số ảnh sinh thiếu chi tiết,Quan sát 31 ảnh không phù hợp nhãn,"Ảnh tối, quá sáng hoặc ký hiệu biến dạng",Kết hợp đánh giá định lượng và trực quan
+PH06,CNN có thể dự đoán không phù hợp với độ tự tin cao,"Xác suất trung bình của 229 ảnh không phù hợp là 83,04%",Softmax không đảm bảo độ chính xác,Không sử dụng xác suất làm tiêu chí duy nhất
+PH07,Đánh giá được thực hiện trên 5000 ảnh sinh,1000 vector Noise dùng chung cho 5 lớp,Chỉ sử dụng một bộ Noise đánh giá,Mở rộng nhiều hạt giống nếu có tài nguyên

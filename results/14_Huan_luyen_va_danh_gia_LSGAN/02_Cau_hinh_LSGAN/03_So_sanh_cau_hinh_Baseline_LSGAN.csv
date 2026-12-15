@@ -1,0 +1,26 @@
+﻿Thành phần,Baseline,LSGAN,Giữ nguyên
+so_lop,5,5,True
+cac_lop_goc,"[1, 2, 12, 13, 38]","[1, 2, 12, 13, 38]",True
+anh_xa_nhan,"{1: 0, 2: 1, 12: 2, 13: 3, 38: 4}","{1: 0, 2: 1, 12: 2, 13: 3, 38: 4}",True
+ten_lop_moi,"{0: 'Giới hạn tốc độ 30 km/h', 1: 'Giới hạn tốc độ 50 km/h', 2: 'Đường ưu tiên', 3: 'Nhường đường', 4: 'Đi về phía bên phải'}","{0: 'Giới hạn tốc độ 30 km/h', 1: 'Giới hạn tốc độ 50 km/h', 2: 'Đường ưu tiên', 3: 'Nhường đường', 4: 'Đi về phía bên phải'}",True
+kich_thuoc_anh,64,64,True
+so_kenh_mau,3,3,True
+so_chieu_nhieu,100,100,True
+so_chieu_embedding,50,50,True
+so_kenh_co_so_g,64,64,True
+so_kenh_co_so_d,64,64,True
+he_so_leaky_relu,0.2,0.2,True
+batch_size,64,64,True
+so_anh_huan_luyen,7230,7230,True
+so_batch_moi_epoch,113,113,True
+so_worker,2,2,True
+persistent_workers,False,False,True
+rng_dung_chung,True,True,True
+mean,"[0.5, 0.5, 0.5]","[0.5, 0.5, 0.5]",True
+std,"[0.5, 0.5, 0.5]","[0.5, 0.5, 0.5]",True
+ham_mat_mat,BCEWithLogitsLoss,Least Squares Loss,False
+optimizer_g,"{'ten': 'Adam', 'learning_rate': 0.0002, 'beta_1': 0.5, 'beta_2': 0.999, 'epsilon': 1e-08, 'weight_decay': 0, 'amsgrad': False}","{'ten': 'Adam', 'learning_rate': 0.0002, 'beta_1': 0.5, 'beta_2': 0.999, 'epsilon': 1e-08, 'weight_decay': 0, 'amsgrad': False}",True
+optimizer_d,"{'ten': 'Adam', 'learning_rate': 0.0002, 'beta_1': 0.5, 'beta_2': 0.999, 'epsilon': 1e-08, 'weight_decay': 0, 'amsgrad': False}","{'ten': 'Adam', 'learning_rate': 0.0002, 'beta_1': 0.5, 'beta_2': 0.999, 'epsilon': 1e-08, 'weight_decay': 0, 'amsgrad': False}",True
+random_seed,42,42,True
+ty_le_cap_nhat_D_G,"[1, 1]","[1, 1]",True
+chinh_sach_huan_luyen,"{'generator_trong_buoc_d': 'train', 'generator_trong_buoc_g': 'train', 'discriminator_trong_buoc_d': 'train', 'discriminator_trong_buoc_g': 'train', 'dong_bang_tham_so_d_trong_buoc_g': True, 'khoi_phuc_buffer_d_trong_buoc_g': True, 'kiem_tra_gradient_truoc_cap_nhat': True, 'gradient_clipping': False, 'mixed_precision': False}","{'generator_trong_buoc_d': 'train', 'generator_trong_buoc_g': 'train', 'discriminator_trong_buoc_d': 'train', 'discriminator_trong_buoc_g': 'train', 'dong_bang_tham_so_d_trong_buoc_g': True, 'khoi_phuc_buffer_d_trong_buoc_g': True, 'kiem_tra_gradient_truoc_cap_nhat': True, 'gradient_clipping': False, 'mixed_precision': False}",True

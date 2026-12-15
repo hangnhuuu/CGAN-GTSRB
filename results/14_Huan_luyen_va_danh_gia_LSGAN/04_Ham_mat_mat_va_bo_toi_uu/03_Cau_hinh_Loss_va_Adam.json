@@ -1,0 +1,29 @@
+{
+    "ham_mat_mat": "Least Squares Loss",
+    "pytorch_loss": "MSELoss",
+    "reduction": "mean",
+    "nhan_that": 1.0,
+    "nhan_gia": 0.0,
+    "muc_tieu_generator": 1.0,
+    "he_so_loss_d": 0.5,
+    "he_so_loss_g": 0.5,
+    "sigmoid_dau_ra_discriminator": false,
+    "optimizer_g": {
+        "ten": "Adam",
+        "learning_rate": 0.0002,
+        "beta_1": 0.5,
+        "beta_2": 0.999,
+        "epsilon": 1e-08,
+        "weight_decay": 0,
+        "amsgrad": false
+    },
+    "optimizer_d": {
+        "ten": "Adam",
+        "learning_rate": 0.0002,
+        "beta_1": 0.5,
+        "beta_2": 0.999,
+        "epsilon": 1e-08,
+        "weight_decay": 0,
+        "amsgrad": false
+    }
+}

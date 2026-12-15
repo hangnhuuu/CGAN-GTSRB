@@ -1,0 +1,103 @@
+{
+    "ten_mo_hinh": "Conditional LSGAN",
+    "so_lop": 5,
+    "cac_lop_goc": [
+        1,
+        2,
+        12,
+        13,
+        38
+    ],
+    "anh_xa_nhan": {
+        "1": 0,
+        "2": 1,
+        "12": 2,
+        "13": 3,
+        "38": 4
+    },
+    "ten_lop_moi": {
+        "0": "Giới hạn tốc độ 30 km/h",
+        "1": "Giới hạn tốc độ 50 km/h",
+        "2": "Đường ưu tiên",
+        "3": "Nhường đường",
+        "4": "Đi về phía bên phải"
+    },
+    "kich_thuoc_anh": 64,
+    "so_kenh_mau": 3,
+    "so_chieu_nhieu": 100,
+    "so_chieu_embedding": 50,
+    "so_kenh_co_so_g": 64,
+    "so_kenh_co_so_d": 64,
+    "he_so_leaky_relu": 0.2,
+    "batch_size": 64,
+    "so_anh_huan_luyen": 7230,
+    "so_batch_moi_epoch": 113,
+    "so_worker": 2,
+    "persistent_workers": false,
+    "rng_dung_chung": true,
+    "mean": [
+        0.5,
+        0.5,
+        0.5
+    ],
+    "std": [
+        0.5,
+        0.5,
+        0.5
+    ],
+    "ham_mat_mat": "Least Squares Loss",
+    "optimizer_g": {
+        "ten": "Adam",
+        "learning_rate": 0.0002,
+        "beta_1": 0.5,
+        "beta_2": 0.999,
+        "epsilon": 1e-08,
+        "weight_decay": 0,
+        "amsgrad": false
+    },
+    "optimizer_d": {
+        "ten": "Adam",
+        "learning_rate": 0.0002,
+        "beta_1": 0.5,
+        "beta_2": 0.999,
+        "epsilon": 1e-08,
+        "weight_decay": 0,
+        "amsgrad": false
+    },
+    "random_seed": 42,
+    "ty_le_cap_nhat_D_G": [
+        1,
+        1
+    ],
+    "chinh_sach_huan_luyen": {
+        "generator_trong_buoc_d": "train",
+        "generator_trong_buoc_g": "train",
+        "discriminator_trong_buoc_d": "train",
+        "discriminator_trong_buoc_g": "train",
+        "dong_bang_tham_so_d_trong_buoc_g": true,
+        "khoi_phuc_buffer_d_trong_buoc_g": true,
+        "kiem_tra_gradient_truoc_cap_nhat": true,
+        "gradient_clipping": false,
+        "mixed_precision": false
+    },
+    "cau_hinh_least_squares": {
+        "ham_co_so": "MSELoss",
+        "nhan_that": 1.0,
+        "nhan_gia": 0.0,
+        "nhan_muc_tieu_generator": 1.0,
+        "he_so_loss_discriminator": 0.5,
+        "he_so_loss_generator": 0.5,
+        "reduction": "mean",
+        "sigmoid_dau_ra_discriminator": false
+    },
+    "so_epoch_huan_luyen": 50,
+    "so_epoch_chay_thu": 2,
+    "hat_giong_danh_gia": 2026,
+    "so_anh_danh_gia_moi_lop": 1000,
+    "nguon_khoi_tao": {
+        "mo_hinh": "Conditional DCGAN Baseline",
+        "epoch": 0,
+        "tep": "03_Diem_luu_huan_luyen/02_Baseline/Checkpoint_Epoch_000.pt",
+        "su_dung_trong_so_epoch_50": false
+    }
+}
