@@ -1,0 +1,34 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Du lieu
+02_Du_lieu/
+data/
+datasets/
+GTSRB/
+
+# Checkpoint va trong so mo hinh
+03_Diem_luu_huan_luyen/
+04_Mo_hinh/
+checkpoints/
+*.pt
+*.pth
+*.ckpt
+
+# Tep tam va thong tin bao mat
+*.tmp
+*.log
+.env
+.env.*
+.DS_Store
+Thumbs.db
+
+# Trinh soan thao
+.vscode/
+.idea/
